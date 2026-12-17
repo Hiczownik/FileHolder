@@ -25,7 +25,7 @@ jobs:
         steps:
             # A PR opened with GITHUB_TOKEN doesn't start other workflows, so the release PR gets no CI run of its own.
             # It only changes version numbers and the changelog, which the next push to main checks anyway.
-            - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+            - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
               with:
                   config-file: release-please-config.json
                   manifest-file: .release-please-manifest.json
